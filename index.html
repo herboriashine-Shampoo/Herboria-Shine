@@ -14,11 +14,12 @@
 <meta property="og:description" content="Herbal shampoo and 100% herbal, organic, sun-infused hair oil made for naturally stronger-looking, softer and shinier hair. Cash on delivery available across Pakistan.">
 <meta property="og:url" content="https://herboriashine.com/">
 <meta property="og:site_name" content="Herboria Shine">
-<meta property="og:image" content="assets/herboria-hair-oil-gallery-1.jpg">
+<meta property="og:image" content="https://herboriashine.com/assets/herboria-hair-oil-gallery-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Herboria Shine Shampoo Pakistan">
-<meta name="twitter:description" content="Buy Herboria Shine herbal shampoo online in Pakistan. Paraben-free, silicone-free and available with cash on delivery.">
+<meta name="twitter:title" content="Herboria Shine Herbal Shampoo & Hair Oil Pakistan">
+<meta name="twitter:description" content="Build a complete herbal hair-care routine with Herboria Shine Shampoo and sun-infused Hair Oil. Cash on delivery across Pakistan.">
 <meta name="theme-color" content="#1a3a2a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231a3a2a'/%3E%3Cpath d='M18 43c18 1 27-10 29-28-17 2-30 10-29 28Z' fill='%23e8c97a'/%3E%3Cpath d='M19 46c8-12 15-19 27-29' fill='none' stroke='%23fff9f2' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -920,6 +921,54 @@
   @media (max-width:900px){ .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
   @media (max-width:600px){ .media-grid{grid-template-columns:1fr}.collection-gallery-head{align-items:flex-start;flex-direction:column}.cart-line{grid-template-columns:58px 1fr}.cart-line img{width:58px;height:68px}.cart-line-controls{grid-column:1/-1;justify-content:flex-end}.cart-pill{right:18px;bottom:94px}.media-grid img{min-height:220px;} }
 
+  /* -- TWO-PRODUCT LANDING PAGE -- */
+  .hero { min-height:auto; padding-top:128px; padding-bottom:84px; }
+  .hero-inner { grid-template-columns:1.03fr .97fr; gap:52px; }
+  .hero-tagline { font-size:clamp(3rem,5.4vw,4.75rem); }
+  .hero-sub { max-width:650px; font-size:1.06rem; }
+  .hero-quick-prices { display:flex; flex-wrap:wrap; gap:12px; margin-top:34px; }
+  .hero-quick-price { min-width:154px; padding:14px 16px; border:1px solid rgba(26,58,42,.13); border-radius:16px; background:rgba(255,255,255,.72); }
+  .hero-quick-price strong { display:block; color:var(--forest); font-family:'Cormorant Garamond',serif; font-size:1.55rem; line-height:1; }
+  .hero-quick-price span { display:block; margin-top:5px; color:var(--text-mid); font-size:.78rem; }
+  .routine-stage { width:100%; min-height:530px; position:relative; display:grid; grid-template-columns:1fr 1fr; align-items:end; gap:18px; padding:34px 28px 76px; border-radius:36px; background:linear-gradient(145deg,#173c2a,#0e251a); box-shadow:0 34px 90px rgba(26,58,42,.22); overflow:hidden; isolation:isolate; }
+  .routine-stage::before { content:''; position:absolute; inset:-35% -15% auto; height:70%; background:radial-gradient(circle,rgba(232,201,122,.25),transparent 65%); z-index:-1; }
+  .hero-product { position:relative; margin:0; text-align:center; }
+  .hero-product:nth-child(2) { transform:translateY(-26px); }
+  .hero-product img { width:100%; height:330px; object-fit:cover; border-radius:22px; border:1px solid rgba(255,255,255,.2); box-shadow:0 20px 45px rgba(0,0,0,.28); }
+  .hero-product figcaption { margin-top:12px; color:#fff; font-weight:700; font-size:.9rem; }
+  .hero-product figcaption span { display:block; color:var(--gold-light); font-weight:500; font-size:.76rem; margin-top:3px; }
+  .routine-step { position:absolute; top:12px; left:12px; padding:7px 11px; border-radius:999px; background:var(--gold-light); color:var(--forest); font-size:.72rem; font-weight:800; }
+  .routine-total { position:absolute; left:26px; right:26px; bottom:22px; display:flex; align-items:center; justify-content:space-between; gap:14px; color:#fff; }
+  .routine-total span { color:rgba(255,255,255,.7); font-size:.78rem; }
+  .routine-total strong { color:var(--gold-light); font-family:'Cormorant Garamond',serif; font-size:1.75rem; }
+  button.btn-primary { border:0; cursor:pointer; font-family:'DM Sans',sans-serif; }
+  button.btn-secondary { cursor:pointer; font-family:'DM Sans',sans-serif; background:transparent; }
+  #order { scroll-margin-top:78px; }
+  .order-form-card { transition:box-shadow .35s ease, transform .35s ease; }
+  .order-section.order-attention .order-form-card { box-shadow:0 0 0 4px rgba(201,168,76,.32),0 24px 70px rgba(26,58,42,.18); transform:translateY(-2px); }
+  .bundle-strip { margin-top:26px; padding:24px 28px; display:flex; align-items:center; justify-content:space-between; gap:24px; border-radius:22px; background:var(--forest); color:#fff; box-shadow:0 18px 45px rgba(26,58,42,.14); }
+  .bundle-strip h3 { font-family:'Cormorant Garamond',serif; font-size:1.7rem; }
+  .bundle-strip p { margin-top:4px; color:rgba(255,255,255,.72); font-size:.88rem; }
+  .bundle-strip .btn-primary { flex:0 0 auto; background:var(--gold); color:var(--forest); box-shadow:none; }
+  .steps-layout.routine-steps { grid-template-columns:repeat(4,1fr); }
+  @media (max-width:900px) {
+    .hero-inner { grid-template-columns:1fr; text-align:left; }
+    .hero-image-wrap { order:initial; }
+    .routine-stage { max-width:650px; margin:0 auto; }
+    .steps-layout.routine-steps { grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width:600px) {
+    .hero { padding-top:104px; }
+    .hero-inner { text-align:center; }
+    .hero-quick-prices { justify-content:center; }
+    .routine-stage { min-height:430px; padding:24px 15px 72px; gap:10px; }
+    .hero-product img { height:245px; }
+    .routine-total { left:18px; right:18px; }
+    .bundle-strip { align-items:stretch; flex-direction:column; text-align:center; }
+    .bundle-strip .btn-primary { justify-content:center; }
+    .steps-layout.routine-steps { grid-template-columns:1fr; }
+  }
+
 </style>
 </head>
 <body>
@@ -952,40 +1001,37 @@
   <div class="hero-inner">
     <div class="hero-content">
       <div class="hero-badge">Made in Pakistan · 100% Original</div>
-      <p class="hero-urdu">Ek Wash Nahi, Ek Transformation!</p>
+      <p class="hero-urdu">Oil se nourish. Shampoo se cleanse.</p>
       <h1 class="hero-tagline">
-        Herboria Shine Herbal<br>
-        Shampoo in <em>Pakistan</em>
+        Complete Herbal Hair Care,<br>
+        From Root to <em>Shine</em>
       </h1>
       <p class="hero-sub">
-        Herboria Shine is a herbal shampoo enriched with Hibiscus Extract, Neem, Fenugreek &amp; Herbal Oils to help cleanse the scalp, nourish hair, and bring out soft, shiny, smooth, and manageable hair.
+        Pair our sun-infused Herbal Hair Oil with Herboria Shine Herbal Shampoo for one simple routine: nourish the scalp and lengths, then gently cleanse for softer, smoother and more manageable hair.
       </p>
       <div class="hero-actions">
-        <a href="#order" class="btn-primary">Order Now</a>
-        <a href="#benefits" class="btn-secondary">Learn More ↓</a>
+        <button type="button" class="btn-primary" data-add-routine>Add Complete Routine — Rs. 1,350</button>
+        <a href="#order" class="btn-secondary" data-shop-separately>Shop Separately</a>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><div class="stat-num">99%</div><div class="stat-label">Customer Satisfaction</div></div>
-        <div class="stat"><div class="stat-num">250ml</div><div class="stat-label">Generous Size</div></div>
-        <div class="stat"><div class="stat-num">Rs.550</div><div class="stat-label">Best Value</div></div>
+      <div class="hero-quick-prices" aria-label="Product prices">
+        <div class="hero-quick-price"><strong>Rs. 800</strong><span>Hair Oil · 120 ml</span></div>
+        <div class="hero-quick-price"><strong>Rs. 550</strong><span>Shampoo · 250 ml</span></div>
+        <div class="hero-quick-price"><strong>COD</strong><span>Across Pakistan</span></div>
       </div>
     </div>
     <div class="hero-image-wrap">
-      <img src="https://images.unsplash.com/photo-1631390659961-9e5836c3cd3d?w=600&q=80" alt="Herboria Shine herbal shampoo bottle in Pakistan" class="hero-bottle-img" onerror="this.style.display='none'">
-      <!-- Fallback visual if image doesn't load -->
-      <div style="width:100%;max-width:440px;min-height:420px;border-radius:24px;background:linear-gradient(135deg,#e8f0e4,#c9e8b4,#f5ede0);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(26,58,42,0.18);padding:40px 30px;text-align:center;animation:float 4s ease-in-out infinite;" id="bottleFallback">
-        <div style="font-size:5rem;margin-bottom:16px;">🌿</div>
-        <div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;color:var(--forest);">Herboria</div>
-        <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:700;color:var(--gold);letter-spacing:0.06em;">SHINE</div>
-        <div style="font-size:0.9rem;letter-spacing:0.18em;color:var(--text-mid);margin-bottom:16px;">SHAMPOO</div>
-        <div style="background:var(--forest);color:#fff;border-radius:12px;padding:12px 22px;font-size:0.8rem;font-weight:600;">Hibiscus Extract &amp; Herbal Oils</div>
-        <div style="margin-top:14px;font-weight:700;color:var(--text-mid);">250 ml · Rs. 550</div>
-      </div>
-      <div class="hero-badge-float">🌺 Paraben Free</div>
-      <div class="hero-price-float">
-        <div class="price-label">Only</div>
-        <div class="price-val">Rs. 550</div>
-        <div class="price-label">250 ml</div>
+      <div class="routine-stage" aria-label="Herboria Shine two-step hair-care routine">
+        <figure class="hero-product">
+          <span class="routine-step">Step 1</span>
+          <img src="https://herboriashine.com/assets/herboria-hair-oil-gallery-1.jpg" alt="Herboria Shine Herbal Hair Oil">
+          <figcaption>Herbal Hair Oil<span>Nourish · 120 ml</span></figcaption>
+        </figure>
+        <figure class="hero-product">
+          <span class="routine-step">Step 2</span>
+          <img src="https://herboriashine.com/assets/shampoo-front-back-studio.jpg" alt="Herboria Shine Herbal Shampoo">
+          <figcaption>Herbal Shampoo<span>Cleanse · 250 ml</span></figcaption>
+        </figure>
+        <div class="routine-total"><span>Complete two-step routine</span><strong>Rs. 1,350</strong></div>
       </div>
     </div>
   </div>
@@ -997,16 +1043,16 @@
     <span class="marquee-item">Hibiscus Extract</span>
     <span class="marquee-item">Paraben Free</span>
     <span class="marquee-item">Silicone Free</span>
-    <span class="marquee-item">Salon Jaise Results Ghar Baithe</span>
-    <span class="marquee-item">Customer Loved Formula</span>
+    <span class="marquee-item">Sun-Infused Hair Oil</span>
+    <span class="marquee-item">Two-Step Hair Care</span>
     <span class="marquee-item">Delivery All Over Pakistan</span>
     <span class="marquee-item">Gentle Herbal Formula</span>
     <span class="marquee-item">Herbal Oils</span>
     <span class="marquee-item">Hibiscus Extract</span>
     <span class="marquee-item">Paraben Free</span>
     <span class="marquee-item">Silicone Free</span>
-    <span class="marquee-item">Salon Jaise Results Ghar Baithe</span>
-    <span class="marquee-item">Customer Loved Formula</span>
+    <span class="marquee-item">Sun-Infused Hair Oil</span>
+    <span class="marquee-item">Two-Step Hair Care</span>
     <span class="marquee-item">Delivery All Over Pakistan</span>
     <span class="marquee-item">Gentle Herbal Formula</span>
     <span class="marquee-item">Herbal Oils</span>
@@ -1023,7 +1069,7 @@
     </div>
     <div class="products-grid">
       <article class="product-card reveal">
-        <img class="product-image" src="assets/shampoo-front-back-studio.jpg" alt="Herboria Shine herbal shampoo front and back bottles">
+        <img class="product-image" src="https://herboriashine.com/assets/shampoo-front-back-studio.jpg" alt="Herboria Shine herbal shampoo front and back bottles">
         <div class="product-body">
           <div class="product-kicker">Cleanse & Shine</div>
           <h3 class="product-name">Herboria Shine Herbal Shampoo</h3>
@@ -1033,7 +1079,7 @@
         </div>
       </article>
       <article class="product-card reveal">
-        <img class="product-image" src="assets/herboria-hair-oil-gallery-1.jpg" alt="Herboria Shine herbal hair oil">
+        <img class="product-image" src="https://herboriashine.com/assets/herboria-hair-oil-gallery-1.jpg" alt="Herboria Shine herbal hair oil">
         <div class="product-body">
           <div class="product-kicker">Nourish & Strengthen</div>
           <h3 class="product-name">Herboria Shine Herbal Hair Oil</h3>
@@ -1043,9 +1089,13 @@
         </div>
       </article>
     </div>
+    <div class="bundle-strip reveal">
+      <div><h3>Prefer the complete routine?</h3><p>One Hair Oil + one Shampoo · Rs. 1,350 before delivery</p></div>
+      <button type="button" class="btn-primary" data-add-routine>Add Both to Cart</button>
+    </div>
 
     <div class="oil-feature reveal" id="hair-oil">
-      <img src="assets/herboria-hair-oil-main.jpg" alt="Herboria Shine sun-infused herbal hair oil bottle">
+      <img src="https://herboriashine.com/assets/herboria-hair-oil-main.jpg" alt="Herboria Shine sun-infused herbal hair oil bottle">
       <div>
         <p class="section-label" style="color:var(--gold-light)">New Herbal Hair Oil</p>
         <h2 class="section-title">Sun-Infused Care,<br><em>Rooted in Nature</em></h2>
@@ -1067,15 +1117,15 @@
         <a href="#order" class="btn-secondary">Build Your Order ↓</a>
       </div>
       <div class="media-grid">
-        <figure><img loading="lazy" src="assets/oil-benefits-poster.jpg" alt="Herboria Shine hair oil benefits and eight precious herbs"></figure>
-        <figure><img loading="lazy" src="assets/oil-campaign-collage.jpg" alt="Herboria Shine hair oil campaign and usage images"></figure>
-        <figure><img loading="lazy" src="assets/oil-lifestyle-gallery.jpg" alt="Herboria Shine hair oil lifestyle photography"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-herbs-poster.jpg" alt="Herboria Shine shampoo with powerful herbal ingredients"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-launch-banner.jpg" alt="Herboria Shine shampoo launch banner"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-rice-extract-poster.jpg" alt="Herboria Shine advanced rice extract shampoo poster"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-front-back-dark.jpg" alt="Herboria Shine shampoo front and back bottles on dark background"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-front-back-natural.jpg" alt="Herboria Shine shampoo bottles with natural herbs"></figure>
-        <figure><img loading="lazy" src="assets/shampoo-front-back-studio.jpg" alt="Herboria Shine shampoo front and back bottles in studio setting"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/oil-benefits-poster.jpg" alt="Herboria Shine hair oil benefits and eight precious herbs"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/oil-campaign-collage.jpg" alt="Herboria Shine hair oil campaign and usage images"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/oil-lifestyle-gallery.jpg" alt="Herboria Shine hair oil lifestyle photography"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-herbs-poster.jpg" alt="Herboria Shine shampoo with powerful herbal ingredients"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-launch-banner.jpg" alt="Herboria Shine shampoo launch banner"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-rice-extract-poster.jpg" alt="Herboria Shine advanced rice extract shampoo poster"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-front-back-dark.jpg" alt="Herboria Shine shampoo front and back bottles on dark background"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-front-back-natural.jpg" alt="Herboria Shine shampoo bottles with natural herbs"></figure>
+        <figure><img loading="lazy" src="https://herboriashine.com/assets/shampoo-front-back-studio.jpg" alt="Herboria Shine shampoo front and back bottles in studio setting"></figure>
       </div>
     </div>
   </div>
@@ -1086,8 +1136,8 @@
   <div class="section-wrap">
     <div class="reveal">
       <p class="section-label">Why Choose Herboria</p>
-      <h2 class="section-title">Amazing Benefits<br>You'll <em>Love</em></h2>
-      <p class="section-desc">Herboria Shine Shampoo is made for customers in Pakistan who want herbal hair care for soft, shiny, smooth, and manageable hair. Ab har wash mein mile salon jaise results — ghar baithe!</p>
+      <h2 class="section-title">Two Products,<br><em>One Balanced Routine</em></h2>
+      <p class="section-desc">Use the oil before washing to nourish the scalp and lengths, then cleanse with shampoo. Each product also works on its own, so you can build the routine that suits you.</p>
     </div>
     <div class="benefits-grid">
       <div class="benefit-card reveal">
@@ -1107,8 +1157,8 @@
       </div>
       <div class="benefit-card reveal">
         <div class="benefit-icon">🛡️</div>
-        <div class="benefit-title">Reduces Hair Fall</div>
-        <div class="benefit-desc">Helps reduce hair fall due to breakage and makes hair thicker and stronger with regular use.</div>
+        <div class="benefit-title">Supports Less Breakage</div>
+        <div class="benefit-desc">A consistent oil-and-cleanse routine helps hair feel smoother, easier to manage and less prone to breakage.</div>
       </div>
       <div class="benefit-card reveal">
         <div class="benefit-icon">🪄</div>
@@ -1139,8 +1189,8 @@
   <div class="section-wrap">
     <div class="reveal">
       <p class="section-label" style="color:var(--gold-light)">Power of Nature</p>
-      <h2 class="section-title">Nature's Best<br><em>In Every Wash</em></h2>
-      <p class="section-desc">Each ingredient is carefully selected to deliver maximum benefit to your hair and scalp.</p>
+      <h2 class="section-title">Plant-Powered Care<br><em>From Oil to Wash</em></h2>
+      <p class="section-desc">Herbal extracts and oils support both steps of the Herboria Shine routine: nourishment before washing and a fresh, gentle cleanse.</p>
     </div>
     <div class="ingredients-grid">
       <div class="ingredient-card reveal">
@@ -1298,9 +1348,9 @@
         </div>
       </div>
       <div class="review-card reveal" style="display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--forest),#0f2a1c);color:#fff;">
-        <div style="font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:var(--gold-light);">99%</div>
-        <div style="font-weight:700;font-size:1rem;margin:8px 0;">Customer Satisfaction</div>
-        <div style="font-size:0.85rem;color:rgba(255,255,255,0.7);text-align:center;">Join happy customers all over Pakistan!</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:var(--gold-light);">2</div>
+        <div style="font-weight:700;font-size:1rem;margin:8px 0;">Simple Routine Steps</div>
+        <div style="font-size:0.85rem;color:rgba(255,255,255,0.7);text-align:center;">Nourish with oil, then cleanse with shampoo.</div>
         <a href="#order" style="margin-top:20px;background:#25D366;color:#fff;text-decoration:none;padding:12px 24px;border-radius:50px;font-size:0.85rem;font-weight:700;">Order Now</a>
       </div>
     </div>
@@ -1312,31 +1362,37 @@
   <div class="section-wrap">
     <div class="reveal" style="text-align:center;">
       <p class="section-label">Simple &amp; Effective</p>
-      <h2 class="section-title" style="text-align:center;">Use Karny Ka<br><em>Behtareen Tareeqa</em></h2>
-      <p class="section-desc" style="margin:14px auto 0;text-align:center;">Three simple steps to salon-quality hair at home, every single wash.</p>
+      <h2 class="section-title" style="text-align:center;">Your Complete<br><em>Oil-to-Wash Routine</em></h2>
+      <p class="section-desc" style="margin:14px auto 0;text-align:center;">Use both products together as a simple weekly routine, or use either product on its own when needed.</p>
     </div>
-    <div class="steps-layout">
+    <div class="steps-layout routine-steps">
       <div class="step-card reveal">
         <div class="step-num">1</div>
-        <span class="step-emoji">🚿</span>
-        <div class="step-title">Pani Se Gheela Karein</div>
-        <div class="step-desc">Apne poore baalon aur jild ko achi tarah paani se gheela karein taake shampoo sahi tarah foam banaye.</div>
+        <span class="step-emoji">🌿</span>
+        <div class="step-title">Oil Lagayein</div>
+        <div class="step-desc">Hair Oil ko scalp aur lengths par lagayein, phir fingertips se gently massage karein.</div>
       </div>
       <div class="step-card reveal">
         <div class="step-num">2</div>
-        <span class="step-emoji">🖐️</span>
-        <div class="step-title">Massage Karke Foam Banayein</div>
-        <div class="step-desc">Thora sa shampoo lein aur scalp par 1-2 minute tak naram hathoon se circular motion mein massage karein.</div>
+        <span class="step-emoji">☀️</span>
+        <div class="step-title">Absorb Hone Dein</div>
+        <div class="step-desc">Oil ko apni preferred pre-wash routine ke mutabiq baalon mein rehne dein.</div>
       </div>
       <div class="step-card reveal">
         <div class="step-num">3</div>
-        <span class="step-emoji">✔️</span>
-        <div class="step-title">Achi Tarah Rinse Karein</div>
-        <div class="step-desc">Pure baalon ko dhoo kar shampoo ka poora asar khatam kar dein. Jab paani saaf aane lage tab rinse complete hai.</div>
+        <span class="step-emoji">🚿</span>
+        <div class="step-title">Shampoo Se Cleanse</div>
+        <div class="step-desc">Baal geelay karke shampoo scalp par lagayein aur 1–2 minute gently massage karein.</div>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-num">4</div>
+        <span class="step-emoji">✨</span>
+        <div class="step-title">Rinse &amp; Shine</div>
+        <div class="step-desc">Achi tarah rinse karein. Zarurat ho to shampoo ka second light wash karein.</div>
       </div>
     </div>
     <div style="margin-top:36px;padding:24px 32px;background:rgba(122,171,110,0.08);border-radius:16px;border:1px solid rgba(122,171,110,0.2);text-align:center;" class="reveal">
-      <strong style="color:var(--forest);">💡 Pro Tip:</strong> <span style="color:var(--text-mid);font-size:0.9rem;">For best results, use regularly 2–3 times per week. Suitable for daily use on all hair types.</span>
+      <strong style="color:var(--forest);">💡 Routine Tip:</strong> <span style="color:var(--text-mid);font-size:0.9rem;">Start with a small amount of oil and adjust the quantity and frequency for your hair type.</span>
     </div>
   </div>
 </section>
@@ -1354,7 +1410,7 @@
     </div>
     <div class="badge-item">
       <div class="badge-icon">🔬</div>
-      <div class="badge-label">Dermatologically<br>Tested</div>
+      <div class="badge-label">Two-Step<br>Herbal Routine</div>
     </div>
     <div class="badge-item">
       <div class="badge-icon">🐰</div>
@@ -1375,14 +1431,14 @@
 <section class="order-section" id="order">
   <div class="order-wrap">
     <div class="reveal">
-      <p class="section-label" style="text-align:center;">Limited Stock Available</p>
+      <p class="section-label" style="text-align:center;">Cash on Delivery Across Pakistan</p>
       <h2 class="order-title">Build Your Cart &amp;<br>Complete Your <em>Order</em></h2>
       <p class="order-desc">Add shampoo, hair oil, or both products to one cart. Then enter your delivery details, review the combined total, and send the complete order through WhatsApp.</p>
     </div>
 
     <div class="order-price-box reveal">
       <div>
-        <div class="order-price-label">Special Price</div>
+        <div class="order-price-label">Order Summary</div>
         <div class="order-price-val" id="topOrderPrice">Cart: Rs. 0</div>
         <div class="order-price-size" id="topOrderSize">Add one or both products</div>
       </div>
@@ -1481,7 +1537,7 @@
     <div class="order-extras reveal">
       <div class="order-extra-item">Delivery All Over Pakistan</div>
       <div class="order-extra-item">Cash on Delivery Available</div>
-      <div class="order-extra-item">Limited Stock – Order Now</div>
+      <div class="order-extra-item">Shampoo, Oil or Both</div>
       <div class="order-extra-item">Secure &amp; Easy Ordering</div>
     </div>
   </div>
@@ -1494,7 +1550,7 @@
     <div class="reveal" style="text-align:center;">
       <p class="section-label">Frequently Asked Questions</p>
       <h2 class="section-title" style="text-align:center;">Herboria Shine Products <em>FAQ</em></h2>
-      <p class="section-desc" style="margin:14px auto 0;text-align:center;">Helpful answers for customers searching for herbal shampoo in Pakistan.</p>
+      <p class="section-desc" style="margin:14px auto 0;text-align:center;">Helpful answers about our herbal shampoo, hair oil and complete two-step routine.</p>
     </div>
     <div class="faq-grid">
       <div class="faq-card reveal">
@@ -1566,19 +1622,12 @@
   }, { threshold: 0.1 });
   reveals.forEach(el => observer.observe(el));
 
-  // Hide fallback bottle if real image loads
-  document.querySelector('.hero-bottle-img')?.addEventListener('load', () => {
-    const fb = document.getElementById('bottleFallback');
-    if(fb) fb.style.display = 'none';
-  });
-
-
   // Multi-product cart + WhatsApp checkout.
   const ORDER_WHATSAPP = '923175308757';
   const DELIVERY_CHARGES = 250;
   const PRODUCTS = {
-    shampoo: { id:'shampoo', name:'Herboria Shine Herbal Shampoo 250ml', short:'Herbal Shampoo', price:550, size:'250 ml', image:'assets/shampoo-front-back-studio.jpg' },
-    oil: { id:'oil', name:'Herboria Shine Herbal Hair Oil 120ml', short:'Herbal Hair Oil', price:800, size:'120 ml', image:'assets/oil-benefits-poster.jpg' }
+    shampoo: { id:'shampoo', name:'Herboria Shine Herbal Shampoo 250ml', short:'Herbal Shampoo', price:550, size:'250 ml', image:'https://herboriashine.com/assets/shampoo-front-back-studio.jpg' },
+    oil: { id:'oil', name:'Herboria Shine Herbal Hair Oil 120ml', short:'Herbal Hair Oil', price:800, size:'120 ml', image:'https://herboriashine.com/assets/oil-benefits-poster.jpg' }
   };
   let cart = { shampoo:0, oil:0 };
   try { cart = { ...cart, ...(JSON.parse(localStorage.getItem('herboriaCart')) || {}) }; } catch(e) {}
@@ -1603,6 +1652,17 @@
   function cartQuantity() { return cartItems().reduce((sum,item) => sum + item.qty, 0); }
   function saveCart() { try { localStorage.setItem('herboriaCart', JSON.stringify(cart)); } catch(e) {} }
 
+  function goToOrder(focusTarget = 'customerName') {
+    const orderSection = document.getElementById('order');
+    if (!orderSection) return;
+    orderSection.classList.remove('order-attention');
+    orderSection.scrollIntoView({behavior:'smooth', block:'start'});
+    requestAnimationFrame(() => orderSection.classList.add('order-attention'));
+    setTimeout(() => orderSection.classList.remove('order-attention'), 1700);
+    const target = document.getElementById(focusTarget);
+    if (target) setTimeout(() => target.focus({preventScroll:true}), 650);
+  }
+
   function changeCart(id, delta) {
     cart[id] = Math.max(0, Math.min(20, (cart[id] || 0) + delta));
     saveCart();
@@ -1615,6 +1675,7 @@
     const delivery = items.length ? DELIVERY_CHARGES : 0;
     const total = subtotal + delivery;
     cartCount.textContent = cartQuantity();
+    document.getElementById('cartPill').setAttribute('aria-label', `Open shopping cart. ${cartQuantity()} item(s), Rs. ${subtotal}`);
     document.getElementById('topOrderPrice').textContent = items.length ? 'Cart: Rs. ' + subtotal : 'Cart: Rs. 0';
     document.getElementById('topOrderSize').textContent = items.length ? cartQuantity() + ' item(s) selected' : 'Add one or both products';
 
@@ -1636,17 +1697,35 @@
   }
 
   document.addEventListener('click', (e) => {
+    const separate = e.target.closest('[data-shop-separately]');
+    if (separate) {
+      e.preventDefault();
+      goToOrder('customerName');
+      return;
+    }
+    const routine = e.target.closest('[data-add-routine]');
+    if (routine) {
+      cart.shampoo = Math.min(20, (cart.shampoo || 0) + 1);
+      cart.oil = Math.min(20, (cart.oil || 0) + 1);
+      saveCart(); renderCart();
+      const original = routine.textContent;
+      routine.textContent = 'Complete Routine Added ✓'; routine.classList.add('added');
+      setTimeout(() => { routine.textContent = original; routine.classList.remove('added'); }, 1100);
+      setTimeout(() => goToOrder('customerName'), 260);
+      return;
+    }
     const add = e.target.closest('[data-add-product]');
     if (add) {
       changeCart(add.dataset.addProduct, 1);
       const original = add.textContent;
       add.textContent = 'Added ✓'; add.classList.add('added');
       setTimeout(() => { add.textContent = original; add.classList.remove('added'); }, 900);
+      if (!add.closest('#postexOrderForm')) setTimeout(() => goToOrder('customerName'), 260);
     }
     const control = e.target.closest('[data-cart-change]');
     if (control) changeCart(control.dataset.cartChange, Number(control.dataset.delta));
   });
-  document.getElementById('cartPill')?.addEventListener('click', () => document.getElementById('order').scrollIntoView({behavior:'smooth'}));
+  document.getElementById('cartPill')?.addEventListener('click', () => goToOrder('customerName'));
 
   function buildOrderData(orderRef) {
     const items = cartItems();
@@ -1693,7 +1772,9 @@
     const data = buildOrderData(currentOrderRef || makeOrderRef()); currentOrderRef = data.orderRef;
     const message = buildOrderMessage(data); setHiddenOrderFields(data,message);
     confirmSendWhatsapp.disabled = true; confirmSendWhatsapp.innerHTML = 'Opening WhatsApp...';
-    window.location.href = `https://wa.me/${ORDER_WHATSAPP}?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/${ORDER_WHATSAPP}?text=${encodeURIComponent(message)}`;
+    confirmSendWhatsapp.dataset.whatsappUrl = whatsappUrl;
+    window.location.href = whatsappUrl;
     setTimeout(() => { confirmSendWhatsapp.disabled = false; confirmSendWhatsapp.innerHTML = 'Confirm &amp; Send Order'; },1200);
   });
 
